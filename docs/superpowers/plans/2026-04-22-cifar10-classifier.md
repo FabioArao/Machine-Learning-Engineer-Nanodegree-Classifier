@@ -226,7 +226,7 @@ code_cell = {
         "    for i in range(5):\n",
         "        print(classes[labels[i]])\n",
         "        image = images[i].numpy()\n",
-        "        plt.imshow(image.T)  # .T converts CHW -> HWC for matplotlib\n",
+        "        plt.imshow(np.transpose(image, (1, 2, 0)))  # CHW -> HWC for matplotlib\n",
         "        plt.show()\n",
         "\n",
         "print('\\nSample images from the training set (normalised — colours will look off):')\n",
